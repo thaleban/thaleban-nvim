@@ -82,9 +82,10 @@ https://code.claude.com/docs; `install.sh` only warns if it is missing.
 
 C and C++ indent with 8 spaces, Python with 4, Go with tabs, Rust with 4, the rest with 2.
 
-C, C++ and Bash use K&R braces: function braces on their own line, all others on the same line.
-JS, TS, CSS, Go and Rust keep every brace on the same line, because their formatters have no
-stable option for function braces. A project's own `.clang-format` or `.editorconfig` wins.
+C, C++, Rust and Bash use K&R braces: function braces on their own line, `if` and loops on the same
+line. JS, TS, CSS and Go keep every brace on the same line, because their formatters have no option
+for it. A project's own `.clang-format`, `rustfmt.toml` or `.editorconfig` wins. Plain
+`cargo fmt` moves Rust braces back; use `cargo fmt -- --config brace_style=AlwaysNextLine`.
 
 ## Keys (leader is Space)
 
